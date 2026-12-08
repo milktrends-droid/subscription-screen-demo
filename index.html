@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light">
+<title>Подписка и счета · kubik</title>
+<style>
+:root{font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#17191c;background:#f3f4f6;font-synthesis:none}
+*{box-sizing:border-box}
+body{margin:0}
+.top{background:white;border-bottom:1px solid #e5e7eb}
+.top-inner,main{max-width:1000px;margin:auto}
+.top-inner{display:flex;align-items:center;gap:10px;padding:14px 24px}
+.brand{font-size:22px;font-weight:650;letter-spacing:-1px;line-height:1}
+.context{margin-left:auto;border:1px solid #d7dbe0;border-radius:8px;padding:3px 8px;font-size:12px;color:#414750}
+main{padding:32px 24px 44px}
+h1,h2,p,dl,dd{margin:0}
+h1{font-size:clamp(28px,4.8vw,38px);line-height:1.12;letter-spacing:-.045em;margin-bottom:8px}
+h2{font-size:21px;line-height:1.2;letter-spacing:-.025em;font-weight:600}
+.intro,.note,dt,.foot{color:#555d68}
+.intro{margin-bottom:24px}
+.card{background:white;border-radius:20px;padding:22px;margin-bottom:14px}
+.card-head,.row,.planline{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.card-head{margin-bottom:17px;align-items:flex-start}
+.note{font-size:14px;margin-top:4px}
+.tag{display:inline-flex;align-items:center;gap:6px;border-radius:6px;background:#fff5d7;color:#654600;border:1px solid #eed496;padding:3px 8px;font-size:12px;font-weight:600;white-space:nowrap}
+.tag:before{content:"";width:6px;height:6px;border-radius:50%;background:#9d710e}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 16px}
+.facts>div{background:#f5f6f7;border-radius:10px;padding:14px}
+dt{font-size:13px}
+dd{font-weight:600;font-size:21px;letter-spacing:-.035em;margin-top:4px;line-height:1.2}
+dd small{display:block;font-size:12px;font-weight:400;letter-spacing:0;color:#555d68;margin-top:4px}
+.amount{font-variant-numeric:tabular-nums;font-size:16px}
+button{font:inherit;cursor:pointer}
+.btn{border:1px solid #cfd3d9;border-radius:8px;background:white;padding:8px 13px;color:#25282d;font-size:14px;font-weight:550}
+.btn:hover{background:#f5f6f7;border-color:#a0a7b0}
+button:focus-visible,summary:focus-visible,input:focus-visible+span{outline:3px solid #3973b8;outline-offset:3px}
+.chooser{border-top:1px solid #e5e7eb;margin-top:16px;padding-top:16px}
+[hidden]{display:none!important}
+fieldset{border:0;padding:0;margin:0}
+legend{font-size:14px;font-weight:550;margin-bottom:8px}
+.terms{display:flex;gap:6px;flex-wrap:wrap}
+.terms label{position:relative;cursor:pointer}
+.terms input{position:absolute;width:1px;height:1px;opacity:0}
+.terms span{display:block;padding:7px 12px;border:1px solid #d7dae0;border-radius:8px;font-size:14px;color:#333}
+.terms input:checked+span{background:#202328;border-color:#202328;color:white}
+.row strong{font-size:16px;font-weight:600}
+.invoice-note{font-size:13px;margin-top:13px;color:#555d68}
+details.card summary{cursor:pointer;font-weight:550}
+ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 20px;list-style:none;padding:0;margin:15px 0 0;font-size:14px}
+li:before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:#9ba1aa;margin:0 9px 3px 0}
+@media(max-width:670px){.top-inner{padding:12px 16px}main{padding:24px 14px}.card{padding:17px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}dd{font-size:19px}ul{grid-template-columns:1fr 1fr}.planline{align-items:flex-start}}
+@media(max-width:370px){.facts{gap:6px}.facts>div{padding:10px}ul{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-inner">
+<svg viewBox="-61 -61 122 122" width="34" height="34" aria-hidden="true"><rect x="-61" y="-61" width="122" height="122" rx="27" fill="#141619"/><path d="M0,-40 34.64,-20 34.64,20 0,40 -34.64,20 -34.64,-20Z M0,-40V40 M34.64,-20 -34.64,20 M34.64,20 -34.64,-20" fill="none" stroke="#fff" stroke-width="2.25" stroke-linejoin="round"/></svg>
+<span class="brand">kubik</span><span class="context">Тестовая копия</span>
+</div></header>
+<main>
+<h1>Подписка и счета</h1>
+<p class="intro">Выберите срок и посмотрите, как меняется сумма счёта. Данные вымышлены.</p>
+<section class="card" aria-labelledby="tariff"><div class="card-head"><div>
+<h2 id="tariff">Ваш тариф «Продажи»</h2><p class="note">Демо Девелопмент</p>
+</div><span class="tag">Ждём оплату</span></div>
+<dl class="facts">
+<div><dt>ЖК в счёте</dt><dd>22<small>цена до 30 ЖК</small></dd></div>
+<div><dt>Аккаунты</dt><dd>4<small>в счёте</small></dd></div>
+<div><dt>Срок</dt><dd><span id="term">3 месяца</span><small>с открытия доступа</small></dd></div>
+<div><dt>Доступ</dt><dd>После оплаты</dd></div>
+</dl>
+<div class="planline"><p class="amount" aria-live="polite" id="price"></p><button type="button" class="btn" id="edit" aria-expanded="false" aria-controls="chooser">Изменить тариф</button></div>
+<div class="chooser" id="chooser" hidden><fieldset><legend>Срок тарифа</legend>
+<div class="terms">
+<label><input type="radio" name="term" value="month"><span>1 месяц</span></label>
+<label><input type="radio" name="term" value="quarter" checked><span>3 месяца</span></label>
+<label><input type="radio" name="term" value="year"><span>12 месяцев</span></label>
+</div></fieldset></div></section>
+<details class="card"><summary>Что входит в тариф «Продажи»</summary>
+<ul><li>Изменения цен</li><li>Анализ цен</li><li>Динамика цен</li><li>Старт продаж</li><li>Новости о стартах продаж</li><li>Акции</li><li>Комиссия агентам</li><li>Продажи по ДДУ</li><li>Влияние на продажи</li><li>Вторичка</li><li>Карточки ЖК и квартир</li><li>Обновления и сигнал о снижении</li><li>Выгрузка в Excel и PDF</li></ul>
+</details>
+<section class="card" aria-labelledby="invoices"><div class="card-head"><div><h2 id="invoices">Счета</h2>
+<p class="note" id="revision">Демонстрационный счёт</p></div></div>
+<div class="row"><div><strong>Счёт № ДЕМО-001</strong><p class="note" id="invoice" aria-live="polite"></p></div><span class="tag">Ждёт оплаты</span></div>
+<p class="invoice-note">Счёт для проверки. Оплачивать его не нужно.</p></section>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+const plans = {month:[1,0,'1 месяц'],quarter:[3,5,'3 месяца'],year:[12,20,'12 месяцев']};
+const rub = new Intl.NumberFormat('ru-RU',{maximumFractionDigits:0});
+function showPlan(key){
+ const [months,discount,label]=plans[key];
+ const month = Math.round(150000*(100-discount)/100);
+ const total = month * months;
+ byId('term').textContent=label;
+ byId('price').textContent=rub.format(month)+' ₽ в месяц'+(discount?' со скидкой '+discount+'%':'')+'.';
+ byId('invoice').textContent=label+' · '+rub.format(total)+' ₽';
+}
+byId('edit').addEventListener('click',()=>{
+ const chooser=byId('chooser');
+ chooser.hidden=!chooser.hidden;
+ byId('edit').setAttribute('aria-expanded',String(!chooser.hidden));
+ if (!chooser.hidden) document.querySelector('input[name="term"]:checked').focus();
+});
+document.querySelectorAll('input[name="term"]').forEach(el=>el.addEventListener('change',()=>showPlan(el.value)));
+showPlan('quarter');
+</script>
+</body></html>
